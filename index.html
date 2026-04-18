@@ -383,13 +383,7 @@ body{font-family:'Amiri',serif;background:var(--cream);color:var(--text);overflo
 
 <script>
 
-/* LIMIT VIDEO TO 23s */
-function limitVid(){
-  const v=document.getElementById('vid2');
-  v.addEventListener('timeupdate',function(){
-    if(v.currentTime>=23){v.pause();v.currentTime=23;}
-  });
-}
+
 
 /* PARTICLES */
 const canvas=document.getElementById('particles-canvas');
